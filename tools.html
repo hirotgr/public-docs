@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>投資信託関連ツール</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg:#0b0f14; --panel:#111720; --text:#e8eef6; --muted:#9fb0c3; --accent:#6aa0ff; }
+    body {
+      margin: 0 10px;
+      padding: 16px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Noto Sans JP', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+    }
+    .wrap { max-width: 1100px; margin: 0 auto; }
+    .panel {
+      background: var(--panel);
+      border-radius: 12px;
+      padding: 14px;
+      box-shadow: 0 6px 20px rgba(0,0,0,.25);
+    }
+    h1 { font-size: 22px; margin: 0 0 14px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .table-wrap { overflow-x: auto; }
+    table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      border-radius: 10px;
+      overflow: hidden;
+      background: #0f141c;
+    }
+    th, td {
+      text-align: left;
+      vertical-align: top;
+      padding: 10px 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.8);
+      font-size: 14px;
+      line-height: 1.55;
+    }
+    th + th, td + td { border-left: 1px solid rgba(255, 255, 255, 0.8); }
+    th {
+      background: #152033;
+      font-weight: 600;
+    }
+    tbody tr:last-child td { border-bottom: none; }
+    ul { margin: 16px 0 0; padding-left: 20px; }
+    li { color: var(--text); line-height: 1.6; }
+    @media (max-width: 720px) {
+      th, td { font-size: 13px; padding: 9px 10px; }
+      h1 { font-size: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="panel">
+      <h1>投資信託関連ツール</h1>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>ツール</th>
+              <th>特徴</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="https://hirotgr.github.io/jfunds-nav-chart" target="_blank" rel="noopener noreferrer">jfunds-nav-chart</a></td>
+              <td>最大10個の投資信託基準価額CSVを比較できます<br>任意の日付で正規化を行い、ドローダウンを分かりやすく描画するのがポイント</td>
+            </tr>
+            <tr>
+              <td><a href="https://hirotgr.github.io/jfunds-comparison" target="_blank" rel="noopener noreferrer">jfunds-comparison</a></td>
+              <td>2つの投資信託基準価額CSVを比較できます<br>乖離率チャートが特徴</td>
+            </tr>
+            <tr>
+              <td><a href="https://hirotgr.github.io/jppm-etf-dev/" target="_blank" rel="noopener noreferrer">jppm-etf-dev</a></td>
+              <td>金の果実シリーズ (1540.T - 1543.T) の市場価格と基準価額の乖離率をチャートとして確認できます</td>
+            </tr>
+            <tr>
+              <td><a href="https://hirotgr.github.io/jfund-unit-chart/" target="_blank" rel="noopener noreferrer">jfund-unit-chart</a></td>
+              <td>投資信託の総口数の推移をチャートとして確認できます</td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/hirotgr/v-goldplus" target="_blank" rel="noopener noreferrer">v-goldplus</a></td>
+              <td>ゴルプラ/ゴルナス基準価額シミュレーション用Pythonスクリプト(精度保証無し)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <ul>
+        <li>
+          投資信託の基準価額データCSVは投資信託運用会社のサイトから取得してください →
+          <a href="https://github.com/hirotgr/jfunds-nav-chart?tab=readme-ov-file#%E6%8A%95%E8%B3%87%E4%BF%A1%E8%A8%97csv%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BE%8B" target="_blank" rel="noopener noreferrer">投資信託CSVデータの例</a>
+        </li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
