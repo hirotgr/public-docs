@@ -1,7 +1,7 @@
 
 # ポエム置き場
 
-## GitHub Pages
+素人がCodex/ChatGPTに作ってもらったツールの一覧です。 \
+お勉強目的であり、品質は保証しません。
 
-* ツール一覧: https://hirotgr.github.io/public-docs/tools.html
-  * 全部素人がCodex/ChatGPTに作ってもらったものなので細かいバグはあるかも
+GitHub Pages: https://hirotgr.github.io/public-docs/tools.html
